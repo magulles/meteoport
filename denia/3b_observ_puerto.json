@@ -1,6 +1,6 @@
 {
   "summary": {
-    "generated_at_utc": "2026-12-09T01:30:52Z",
+    "generated_at_utc": "2026-12-09T17:25:52Z",
     "past_hours": 24,
     "resolution": "1h",
     "source": "simulated_demo"
@@ -14,129 +14,129 @@
       "source": "simulated_demo",
       "observations": [
         {
-          "time": "2026-12-08T01:00:00Z",
-          "hs_port_obs": 0.197,
-          "sea_level_obs": 0.52
-        },
-        {
-          "time": "2026-12-08T02:00:00Z",
-          "hs_port_obs": 0.208,
-          "sea_level_obs": 0.505
-        },
-        {
-          "time": "2026-12-08T03:00:00Z",
-          "hs_port_obs": 0.214,
-          "sea_level_obs": 0.372
-        },
-        {
-          "time": "2026-12-08T04:00:00Z",
-          "hs_port_obs": 0.216,
-          "sea_level_obs": 0.171
-        },
-        {
-          "time": "2026-12-08T05:00:00Z",
-          "hs_port_obs": 0.216,
-          "sea_level_obs": -0.048
-        },
-        {
-          "time": "2026-12-08T06:00:00Z",
-          "hs_port_obs": 0.208,
-          "sea_level_obs": -0.254
-        },
-        {
-          "time": "2026-12-08T07:00:00Z",
-          "hs_port_obs": 0.204,
-          "sea_level_obs": -0.393
-        },
-        {
-          "time": "2026-12-08T08:00:00Z",
-          "hs_port_obs": 0.186,
-          "sea_level_obs": -0.435
-        },
-        {
-          "time": "2026-12-08T09:00:00Z",
-          "hs_port_obs": 0.176,
-          "sea_level_obs": -0.354
-        },
-        {
-          "time": "2026-12-08T10:00:00Z",
-          "hs_port_obs": 0.164,
-          "sea_level_obs": -0.19
-        },
-        {
-          "time": "2026-12-08T11:00:00Z",
-          "hs_port_obs": 0.142,
-          "sea_level_obs": -0.008
-        },
-        {
-          "time": "2026-12-08T12:00:00Z",
-          "hs_port_obs": 0.127,
-          "sea_level_obs": 0.16
-        },
-        {
-          "time": "2026-12-08T13:00:00Z",
-          "hs_port_obs": 0.123,
-          "sea_level_obs": 0.299
-        },
-        {
-          "time": "2026-12-08T14:00:00Z",
-          "hs_port_obs": 0.111,
-          "sea_level_obs": 0.313
-        },
-        {
-          "time": "2026-12-08T15:00:00Z",
-          "hs_port_obs": 0.115,
-          "sea_level_obs": 0.251
-        },
-        {
-          "time": "2026-12-08T16:00:00Z",
-          "hs_port_obs": 0.111,
-          "sea_level_obs": 0.101
-        },
-        {
           "time": "2026-12-08T17:00:00Z",
-          "hs_port_obs": 0.123,
-          "sea_level_obs": -0.082
+          "hs_port_obs": 0.121,
+          "sea_level_obs": -0.081
         },
         {
           "time": "2026-12-08T18:00:00Z",
-          "hs_port_obs": 0.132,
-          "sea_level_obs": -0.266
+          "hs_port_obs": 0.131,
+          "sea_level_obs": -0.255
         },
         {
           "time": "2026-12-08T19:00:00Z",
-          "hs_port_obs": 0.137,
-          "sea_level_obs": -0.387
+          "hs_port_obs": 0.14,
+          "sea_level_obs": -0.383
         },
         {
           "time": "2026-12-08T20:00:00Z",
-          "hs_port_obs": 0.141,
-          "sea_level_obs": -0.396
+          "hs_port_obs": 0.148,
+          "sea_level_obs": -0.409
         },
         {
           "time": "2026-12-08T21:00:00Z",
-          "hs_port_obs": 0.153,
+          "hs_port_obs": 0.156,
           "sea_level_obs": -0.319
         },
         {
           "time": "2026-12-08T22:00:00Z",
-          "hs_port_obs": 0.154,
-          "sea_level_obs": -0.151
+          "hs_port_obs": 0.158,
+          "sea_level_obs": -0.152
         },
         {
           "time": "2026-12-08T23:00:00Z",
-          "hs_port_obs": 0.167,
-          "sea_level_obs": 0.067
+          "hs_port_obs": 0.166,
+          "sea_level_obs": 0.061
         },
         {
           "time": "2026-12-09T00:00:00Z",
-          "hs_port_obs": 0.16,
-          "sea_level_obs": 0.288
+          "hs_port_obs": 0.161,
+          "sea_level_obs": 0.269
         },
         {
           "time": "2026-12-09T01:00:00Z",
-          "hs_port_obs": 0.166,
-          "sea_level_obs": 0.435
+          "hs_port_obs": 0.162,
+          "sea_level_obs": 0.443
+        },
+        {
+          "time": "2026-12-09T02:00:00Z",
+          "hs_port_obs": 0.163,
+          "sea_level_obs": 0.527
+        },
+        {
+          "time": "2026-12-09T03:00:00Z",
+          "hs_port_obs": 0.152,
+          "sea_level_obs": 0.478
+        },
+        {
+          "time": "2026-12-09T04:00:00Z",
+          "hs_port_obs": 0.146,
+          "sea_level_obs": 0.324
+        },
+        {
+          "time": "2026-12-09T05:00:00Z",
+          "hs_port_obs": 0.15,
+          "sea_level_obs": 0.131
+        },
+        {
+          "time": "2026-12-09T06:00:00Z",
+          "hs_port_obs": 0.145,
+          "sea_level_obs": -0.115
+        },
+        {
+          "time": "2026-12-09T07:00:00Z",
+          "hs_port_obs": 0.156,
+          "sea_level_obs": -0.305
+        },
+        {
+          "time": "2026-12-09T08:00:00Z",
+          "hs_port_obs": 0.156,
+          "sea_level_obs": -0.425
+        },
+        {
+          "time": "2026-12-09T09:00:00Z",
+          "hs_port_obs": 0.173,
+          "sea_level_obs": -0.435
+        },
+        {
+          "time": "2026-12-09T10:00:00Z",
+          "hs_port_obs": 0.185,
+          "sea_level_obs": -0.352
+        },
+        {
+          "time": "2026-12-09T11:00:00Z",
+          "hs_port_obs": 0.194,
+          "sea_level_obs": -0.191
+        },
+        {
+          "time": "2026-12-09T12:00:00Z",
+          "hs_port_obs": 0.2,
+          "sea_level_obs": 0.022
+        },
+        {
+          "time": "2026-12-09T13:00:00Z",
+          "hs_port_obs": 0.215,
+          "sea_level_obs": 0.196
+        },
+        {
+          "time": "2026-12-09T14:00:00Z",
+          "hs_port_obs": 0.217,
+          "sea_level_obs": 0.307
+        },
+        {
+          "time": "2026-12-09T15:00:00Z",
+          "hs_port_obs": 0.23,
+          "sea_level_obs": 0.324
+        },
+        {
+          "time": "2026-12-09T16:00:00Z",
+          "hs_port_obs": 0.22,
+          "sea_level_obs": 0.249
+        },
+        {
+          "time": "2026-12-09T17:00:00Z",
+          "hs_port_obs": 0.222,
+          "sea_level_obs": 0.077
         }
       ]
     }
