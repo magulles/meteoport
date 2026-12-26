@@ -1,6 +1,6 @@
 {
   "summary": {
-    "generated_at_utc": "2026-12-26T10:40:09Z",
+    "generated_at_utc": "2026-12-26T19:48:48Z",
     "past_days": 1,
     "forecast_days": 3,
     "resolution": "1h",
@@ -15,489 +15,489 @@
       "source": "simulated_demo",
       "forecast": [
         {
-          "time": "2026-12-25T10:00:00Z",
-          "hs_port_pred": 0.2,
-          "sea_level_pred": -0.462
-        },
-        {
-          "time": "2026-12-25T11:00:00Z",
-          "hs_port_pred": 0.19,
-          "sea_level_pred": -0.37
-        },
-        {
-          "time": "2026-12-25T12:00:00Z",
-          "hs_port_pred": 0.184,
-          "sea_level_pred": -0.186
-        },
-        {
-          "time": "2026-12-25T13:00:00Z",
-          "hs_port_pred": 0.181,
-          "sea_level_pred": 0.017
-        },
-        {
-          "time": "2026-12-25T14:00:00Z",
-          "hs_port_pred": 0.17,
-          "sea_level_pred": 0.209
-        },
-        {
-          "time": "2026-12-25T15:00:00Z",
-          "hs_port_pred": 0.176,
-          "sea_level_pred": 0.327
-        },
-        {
-          "time": "2026-12-25T16:00:00Z",
-          "hs_port_pred": 0.17,
-          "sea_level_pred": 0.359
-        },
-        {
-          "time": "2026-12-25T17:00:00Z",
-          "hs_port_pred": 0.18,
-          "sea_level_pred": 0.287
-        },
-        {
-          "time": "2026-12-25T18:00:00Z",
-          "hs_port_pred": 0.18,
-          "sea_level_pred": 0.141
-        },
-        {
           "time": "2026-12-25T19:00:00Z",
-          "hs_port_pred": 0.182,
-          "sea_level_pred": -0.05
+          "hs_port_pred": 0.178,
+          "sea_level_pred": -0.068
         },
         {
           "time": "2026-12-25T20:00:00Z",
-          "hs_port_pred": 0.187,
-          "sea_level_pred": -0.216
+          "hs_port_pred": 0.18,
+          "sea_level_pred": -0.236
         },
         {
           "time": "2026-12-25T21:00:00Z",
           "hs_port_pred": 0.182,
-          "sea_level_pred": -0.33
+          "sea_level_pred": -0.328
         },
         {
           "time": "2026-12-25T22:00:00Z",
-          "hs_port_pred": 0.182,
-          "sea_level_pred": -0.335
+          "hs_port_pred": 0.184,
+          "sea_level_pred": -0.342
         },
         {
           "time": "2026-12-25T23:00:00Z",
           "hs_port_pred": 0.173,
-          "sea_level_pred": -0.261
+          "sea_level_pred": -0.247
         },
         {
           "time": "2026-12-26T00:00:00Z",
-          "hs_port_pred": 0.161,
-          "sea_level_pred": -0.092
+          "hs_port_pred": 0.172,
+          "sea_level_pred": -0.08
         },
         {
           "time": "2026-12-26T01:00:00Z",
-          "hs_port_pred": 0.152,
-          "sea_level_pred": 0.11
+          "hs_port_pred": 0.156,
+          "sea_level_pred": 0.137
         },
         {
           "time": "2026-12-26T02:00:00Z",
-          "hs_port_pred": 0.136,
-          "sea_level_pred": 0.319
+          "hs_port_pred": 0.152,
+          "sea_level_pred": 0.338
         },
         {
           "time": "2026-12-26T03:00:00Z",
-          "hs_port_pred": 0.126,
-          "sea_level_pred": 0.452
+          "hs_port_pred": 0.137,
+          "sea_level_pred": 0.481
         },
         {
           "time": "2026-12-26T04:00:00Z",
-          "hs_port_pred": 0.117,
-          "sea_level_pred": 0.488
+          "hs_port_pred": 0.126,
+          "sea_level_pred": 0.517
         },
         {
           "time": "2026-12-26T05:00:00Z",
-          "hs_port_pred": 0.102,
-          "sea_level_pred": 0.415
+          "hs_port_pred": 0.121,
+          "sea_level_pred": 0.454
         },
         {
           "time": "2026-12-26T06:00:00Z",
-          "hs_port_pred": 0.101,
-          "sea_level_pred": 0.247
+          "hs_port_pred": 0.111,
+          "sea_level_pred": 0.282
         },
         {
           "time": "2026-12-26T07:00:00Z",
-          "hs_port_pred": 0.102,
-          "sea_level_pred": 0.016
+          "hs_port_pred": 0.113,
+          "sea_level_pred": 0.066
         },
         {
           "time": "2026-12-26T08:00:00Z",
-          "hs_port_pred": 0.103,
-          "sea_level_pred": -0.207
+          "hs_port_pred": 0.114,
+          "sea_level_pred": -0.18
         },
         {
           "time": "2026-12-26T09:00:00Z",
-          "hs_port_pred": 0.111,
-          "sea_level_pred": -0.404
+          "hs_port_pred": 0.118,
+          "sea_level_pred": -0.369
         },
         {
           "time": "2026-12-26T10:00:00Z",
-          "hs_port_pred": 0.122,
-          "sea_level_pred": -0.509
+          "hs_port_pred": 0.131,
+          "sea_level_pred": -0.48
         },
         {
           "time": "2026-12-26T11:00:00Z",
-          "hs_port_pred": 0.135,
-          "sea_level_pred": -0.501
+          "hs_port_pred": 0.14,
+          "sea_level_pred": -0.465
         },
         {
           "time": "2026-12-26T12:00:00Z",
-          "hs_port_pred": 0.154,
-          "sea_level_pred": -0.387
+          "hs_port_pred": 0.156,
+          "sea_level_pred": -0.362
         },
         {
           "time": "2026-12-26T13:00:00Z",
           "hs_port_pred": 0.17,
-          "sea_level_pred": -0.199
+          "sea_level_pred": -0.186
         },
         {
           "time": "2026-12-26T14:00:00Z",
-          "hs_port_pred": 0.179,
-          "sea_level_pred": 0.023
+          "hs_port_pred": 0.175,
+          "sea_level_pred": 0.017
         },
         {
           "time": "2026-12-26T15:00:00Z",
-          "hs_port_pred": 0.195,
-          "sea_level_pred": 0.202
+          "hs_port_pred": 0.186,
+          "sea_level_pred": 0.196
         },
         {
           "time": "2026-12-26T16:00:00Z",
-          "hs_port_pred": 0.203,
-          "sea_level_pred": 0.331
+          "hs_port_pred": 0.194,
+          "sea_level_pred": 0.301
         },
         {
           "time": "2026-12-26T17:00:00Z",
-          "hs_port_pred": 0.206,
-          "sea_level_pred": 0.337
+          "hs_port_pred": 0.192,
+          "sea_level_pred": 0.326
         },
         {
           "time": "2026-12-26T18:00:00Z",
-          "hs_port_pred": 0.203,
-          "sea_level_pred": 0.261
+          "hs_port_pred": 0.191,
+          "sea_level_pred": 0.235
         },
         {
           "time": "2026-12-26T19:00:00Z",
-          "hs_port_pred": 0.198,
-          "sea_level_pred": 0.112
+          "hs_port_pred": 0.187,
+          "sea_level_pred": 0.077
         },
         {
           "time": "2026-12-26T20:00:00Z",
-          "hs_port_pred": 0.198,
-          "sea_level_pred": -0.062
+          "hs_port_pred": 0.181,
+          "sea_level_pred": -0.107
         },
         {
           "time": "2026-12-26T21:00:00Z",
-          "hs_port_pred": 0.189,
-          "sea_level_pred": -0.216
+          "hs_port_pred": 0.18,
+          "sea_level_pred": -0.266
         },
         {
           "time": "2026-12-26T22:00:00Z",
-          "hs_port_pred": 0.186,
-          "sea_level_pred": -0.317
+          "hs_port_pred": 0.177,
+          "sea_level_pred": -0.357
         },
         {
           "time": "2026-12-26T23:00:00Z",
-          "hs_port_pred": 0.186,
-          "sea_level_pred": -0.309
+          "hs_port_pred": 0.172,
+          "sea_level_pred": -0.346
         },
         {
           "time": "2026-12-27T00:00:00Z",
-          "hs_port_pred": 0.179,
-          "sea_level_pred": -0.218
+          "hs_port_pred": 0.177,
+          "sea_level_pred": -0.252
         },
         {
           "time": "2026-12-27T01:00:00Z",
-          "hs_port_pred": 0.185,
-          "sea_level_pred": -0.035
+          "hs_port_pred": 0.181,
+          "sea_level_pred": -0.061
         },
         {
           "time": "2026-12-27T02:00:00Z",
-          "hs_port_pred": 0.189,
-          "sea_level_pred": 0.169
+          "hs_port_pred": 0.186,
+          "sea_level_pred": 0.137
         },
         {
           "time": "2026-12-27T03:00:00Z",
           "hs_port_pred": 0.189,
-          "sea_level_pred": 0.36
+          "sea_level_pred": 0.333
         },
         {
           "time": "2026-12-27T04:00:00Z",
-          "hs_port_pred": 0.197,
-          "sea_level_pred": 0.471
+          "hs_port_pred": 0.194,
+          "sea_level_pred": 0.462
         },
         {
           "time": "2026-12-27T05:00:00Z",
-          "hs_port_pred": 0.196,
-          "sea_level_pred": 0.496
+          "hs_port_pred": 0.204,
+          "sea_level_pred": 0.494
         },
         {
           "time": "2026-12-27T06:00:00Z",
-          "hs_port_pred": 0.197,
-          "sea_level_pred": 0.397
+          "hs_port_pred": 0.205,
+          "sea_level_pred": 0.415
         },
         {
           "time": "2026-12-27T07:00:00Z",
-          "hs_port_pred": 0.197,
-          "sea_level_pred": 0.221
+          "hs_port_pred": 0.207,
+          "sea_level_pred": 0.232
         },
         {
           "time": "2026-12-27T08:00:00Z",
-          "hs_port_pred": 0.196,
-          "sea_level_pred": -0.006
+          "hs_port_pred": 0.208,
+          "sea_level_pred": 0.01
         },
         {
           "time": "2026-12-27T09:00:00Z",
-          "hs_port_pred": 0.185,
-          "sea_level_pred": -0.244
+          "hs_port_pred": 0.196,
+          "sea_level_pred": -0.226
         },
         {
           "time": "2026-12-27T10:00:00Z",
-          "hs_port_pred": 0.177,
-          "sea_level_pred": -0.428
+          "hs_port_pred": 0.192,
+          "sea_level_pred": -0.391
         },
         {
           "time": "2026-12-27T11:00:00Z",
-          "hs_port_pred": 0.167,
-          "sea_level_pred": -0.508
+          "hs_port_pred": 0.18,
+          "sea_level_pred": -0.476
         },
         {
           "time": "2026-12-27T12:00:00Z",
-          "hs_port_pred": 0.152,
-          "sea_level_pred": -0.492
+          "hs_port_pred": 0.161,
+          "sea_level_pred": -0.444
         },
         {
           "time": "2026-12-27T13:00:00Z",
-          "hs_port_pred": 0.132,
-          "sea_level_pred": -0.356
+          "hs_port_pred": 0.149,
+          "sea_level_pred": -0.326
         },
         {
           "time": "2026-12-27T14:00:00Z",
-          "hs_port_pred": 0.123,
-          "sea_level_pred": -0.164
+          "hs_port_pred": 0.129,
+          "sea_level_pred": -0.125
         },
         {
           "time": "2026-12-27T15:00:00Z",
-          "hs_port_pred": 0.11,
-          "sea_level_pred": 0.046
-        },
-        {
-          "time": "2026-12-27T16:00:00Z",
-          "hs_port_pred": 0.107,
-          "sea_level_pred": 0.233
-        },
-        {
-          "time": "2026-12-27T17:00:00Z",
-          "hs_port_pred": 0.105,
-          "sea_level_pred": 0.331
-        },
-        {
-          "time": "2026-12-27T18:00:00Z",
-          "hs_port_pred": 0.102,
-          "sea_level_pred": 0.335
-        },
-        {
-          "time": "2026-12-27T19:00:00Z",
-          "hs_port_pred": 0.114,
-          "sea_level_pred": 0.249
-        },
-        {
-          "time": "2026-12-27T20:00:00Z",
           "hs_port_pred": 0.116,
           "sea_level_pred": 0.077
         },
         {
+          "time": "2026-12-27T16:00:00Z",
+          "hs_port_pred": 0.108,
+          "sea_level_pred": 0.259
+        },
+        {
+          "time": "2026-12-27T17:00:00Z",
+          "hs_port_pred": 0.105,
+          "sea_level_pred": 0.365
+        },
+        {
+          "time": "2026-12-27T18:00:00Z",
+          "hs_port_pred": 0.1,
+          "sea_level_pred": 0.357
+        },
+        {
+          "time": "2026-12-27T19:00:00Z",
+          "hs_port_pred": 0.106,
+          "sea_level_pred": 0.254
+        },
+        {
+          "time": "2026-12-27T20:00:00Z",
+          "hs_port_pred": 0.116,
+          "sea_level_pred": 0.092
+        },
+        {
           "time": "2026-12-27T21:00:00Z",
-          "hs_port_pred": 0.129,
-          "sea_level_pred": -0.093
+          "hs_port_pred": 0.125,
+          "sea_level_pred": -0.106
         },
         {
           "time": "2026-12-27T22:00:00Z",
-          "hs_port_pred": 0.143,
-          "sea_level_pred": -0.246
+          "hs_port_pred": 0.131,
+          "sea_level_pred": -0.258
         },
         {
           "time": "2026-12-27T23:00:00Z",
-          "hs_port_pred": 0.161,
-          "sea_level_pred": -0.336
+          "hs_port_pred": 0.146,
+          "sea_level_pred": -0.348
         },
         {
           "time": "2026-12-28T00:00:00Z",
-          "hs_port_pred": 0.169,
-          "sea_level_pred": -0.312
+          "hs_port_pred": 0.155,
+          "sea_level_pred": -0.342
         },
         {
           "time": "2026-12-28T01:00:00Z",
-          "hs_port_pred": 0.181,
-          "sea_level_pred": -0.204
+          "hs_port_pred": 0.167,
+          "sea_level_pred": -0.228
         },
         {
           "time": "2026-12-28T02:00:00Z",
-          "hs_port_pred": 0.182,
-          "sea_level_pred": -0.029
+          "hs_port_pred": 0.174,
+          "sea_level_pred": -0.055
         },
         {
           "time": "2026-12-28T03:00:00Z",
-          "hs_port_pred": 0.187,
-          "sea_level_pred": 0.186
+          "hs_port_pred": 0.172,
+          "sea_level_pred": 0.15
         },
         {
           "time": "2026-12-28T04:00:00Z",
-          "hs_port_pred": 0.185,
-          "sea_level_pred": 0.36
+          "hs_port_pred": 0.179,
+          "sea_level_pred": 0.335
         },
         {
           "time": "2026-12-28T05:00:00Z",
-          "hs_port_pred": 0.185,
-          "sea_level_pred": 0.472
+          "hs_port_pred": 0.17,
+          "sea_level_pred": 0.428
         },
         {
           "time": "2026-12-28T06:00:00Z",
-          "hs_port_pred": 0.181,
-          "sea_level_pred": 0.477
+          "hs_port_pred": 0.169,
+          "sea_level_pred": 0.444
         },
         {
           "time": "2026-12-28T07:00:00Z",
           "hs_port_pred": 0.169,
-          "sea_level_pred": 0.369
+          "sea_level_pred": 0.343
         },
         {
           "time": "2026-12-28T08:00:00Z",
-          "hs_port_pred": 0.166,
-          "sea_level_pred": 0.186
+          "hs_port_pred": 0.173,
+          "sea_level_pred": 0.147
         },
         {
           "time": "2026-12-28T09:00:00Z",
           "hs_port_pred": 0.171,
-          "sea_level_pred": -0.054
+          "sea_level_pred": -0.072
         },
         {
           "time": "2026-12-28T10:00:00Z",
-          "hs_port_pred": 0.17,
-          "sea_level_pred": -0.265
+          "hs_port_pred": 0.178,
+          "sea_level_pred": -0.292
         },
         {
           "time": "2026-12-28T11:00:00Z",
-          "hs_port_pred": 0.171,
-          "sea_level_pred": -0.436
+          "hs_port_pred": 0.179,
+          "sea_level_pred": -0.452
         },
         {
           "time": "2026-12-28T12:00:00Z",
-          "hs_port_pred": 0.175,
-          "sea_level_pred": -0.503
+          "hs_port_pred": 0.19,
+          "sea_level_pred": -0.499
         },
         {
           "time": "2026-12-28T13:00:00Z",
-          "hs_port_pred": 0.182,
-          "sea_level_pred": -0.451
+          "hs_port_pred": 0.197,
+          "sea_level_pred": -0.449
         },
         {
           "time": "2026-12-28T14:00:00Z",
-          "hs_port_pred": 0.196,
-          "sea_level_pred": -0.297
+          "hs_port_pred": 0.209,
+          "sea_level_pred": -0.29
         },
         {
           "time": "2026-12-28T15:00:00Z",
-          "hs_port_pred": 0.204,
-          "sea_level_pred": -0.102
+          "hs_port_pred": 0.218,
+          "sea_level_pred": -0.077
         },
         {
           "time": "2026-12-28T16:00:00Z",
-          "hs_port_pred": 0.208,
-          "sea_level_pred": 0.119
+          "hs_port_pred": 0.215,
+          "sea_level_pred": 0.138
         },
         {
           "time": "2026-12-28T17:00:00Z",
-          "hs_port_pred": 0.208,
-          "sea_level_pred": 0.276
+          "hs_port_pred": 0.218,
+          "sea_level_pred": 0.319
         },
         {
           "time": "2026-12-28T18:00:00Z",
-          "hs_port_pred": 0.207,
-          "sea_level_pred": 0.373
+          "hs_port_pred": 0.223,
+          "sea_level_pred": 0.402
         },
         {
           "time": "2026-12-28T19:00:00Z",
-          "hs_port_pred": 0.206,
-          "sea_level_pred": 0.346
+          "hs_port_pred": 0.215,
+          "sea_level_pred": 0.399
         },
         {
           "time": "2026-12-28T20:00:00Z",
-          "hs_port_pred": 0.199,
-          "sea_level_pred": 0.251
+          "hs_port_pred": 0.203,
+          "sea_level_pred": 0.28
         },
         {
           "time": "2026-12-28T21:00:00Z",
-          "hs_port_pred": 0.185,
-          "sea_level_pred": 0.078
+          "hs_port_pred": 0.189,
+          "sea_level_pred": 0.102
         },
         {
           "time": "2026-12-28T22:00:00Z",
-          "hs_port_pred": 0.174,
-          "sea_level_pred": -0.119
+          "hs_port_pred": 0.172,
+          "sea_level_pred": -0.085
         },
         {
           "time": "2026-12-28T23:00:00Z",
-          "hs_port_pred": 0.16,
-          "sea_level_pred": -0.276
+          "hs_port_pred": 0.163,
+          "sea_level_pred": -0.232
         },
         {
           "time": "2026-12-29T00:00:00Z",
-          "hs_port_pred": 0.149,
-          "sea_level_pred": -0.345
+          "hs_port_pred": 0.148,
+          "sea_level_pred": -0.321
         },
         {
           "time": "2026-12-29T01:00:00Z",
-          "hs_port_pred": 0.135,
-          "sea_level_pred": -0.318
+          "hs_port_pred": 0.131,
+          "sea_level_pred": -0.297
         },
         {
           "time": "2026-12-29T02:00:00Z",
-          "hs_port_pred": 0.125,
-          "sea_level_pred": -0.208
+          "hs_port_pred": 0.118,
+          "sea_level_pred": -0.199
         },
         {
           "time": "2026-12-29T03:00:00Z",
-          "hs_port_pred": 0.12,
-          "sea_level_pred": -0.024
+          "hs_port_pred": 0.11,
+          "sea_level_pred": -0.013
         },
         {
           "time": "2026-12-29T04:00:00Z",
-          "hs_port_pred": 0.121,
-          "sea_level_pred": 0.18
+          "hs_port_pred": 0.111,
+          "sea_level_pred": 0.169
         },
         {
           "time": "2026-12-29T05:00:00Z",
-          "hs_port_pred": 0.128,
+          "hs_port_pred": 0.113,
           "sea_level_pred": 0.343
         },
         {
           "time": "2026-12-29T06:00:00Z",
-          "hs_port_pred": 0.129,
-          "sea_level_pred": 0.427
+          "hs_port_pred": 0.115,
+          "sea_level_pred": 0.426
         },
         {
           "time": "2026-12-29T07:00:00Z",
-          "hs_port_pred": 0.139,
-          "sea_level_pred": 0.416
+          "hs_port_pred": 0.125,
+          "sea_level_pred": 0.397
         },
         {
           "time": "2026-12-29T08:00:00Z",
-          "hs_port_pred": 0.145,
-          "sea_level_pred": 0.313
+          "hs_port_pred": 0.133,
+          "sea_level_pred": 0.269
         },
         {
           "time": "2026-12-29T09:00:00Z",
-          "hs_port_pred": 0.153,
-          "sea_level_pred": 0.113
+          "hs_port_pred": 0.144,
+          "sea_level_pred": 0.077
         },
         {
           "time": "2026-12-29T10:00:00Z",
-          "hs_port_pred": 0.159,
-          "sea_level_pred": -0.119
+          "hs_port_pred": 0.149,
+          "sea_level_pred": -0.15
+        },
+        {
+          "time": "2026-12-29T11:00:00Z",
+          "hs_port_pred": 0.155,
+          "sea_level_pred": -0.365
+        },
+        {
+          "time": "2026-12-29T12:00:00Z",
+          "hs_port_pred": 0.158,
+          "sea_level_pred": -0.499
+        },
+        {
+          "time": "2026-12-29T13:00:00Z",
+          "hs_port_pred": 0.162,
+          "sea_level_pred": -0.529
+        },
+        {
+          "time": "2026-12-29T14:00:00Z",
+          "hs_port_pred": 0.165,
+          "sea_level_pred": -0.453
+        },
+        {
+          "time": "2026-12-29T15:00:00Z",
+          "hs_port_pred": 0.158,
+          "sea_level_pred": -0.286
+        },
+        {
+          "time": "2026-12-29T16:00:00Z",
+          "hs_port_pred": 0.157,
+          "sea_level_pred": -0.06
+        },
+        {
+          "time": "2026-12-29T17:00:00Z",
+          "hs_port_pred": 0.152,
+          "sea_level_pred": 0.178
+        },
+        {
+          "time": "2026-12-29T18:00:00Z",
+          "hs_port_pred": 0.15,
+          "sea_level_pred": 0.344
+        },
+        {
+          "time": "2026-12-29T19:00:00Z",
+          "hs_port_pred": 0.152,
+          "sea_level_pred": 0.42
         }
       ]
     }
