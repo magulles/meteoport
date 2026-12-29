@@ -1,7 +1,7 @@
 {
   "source": "Copernicus Marine INSITU IBI NRT",
   "dataset_id": "cmems_obs-ins_glo_phybgcwav_mynrt_na_irr",
-  "generated_at": "2026-12-29T00:21:50Z",
+  "generated_at": "2026-12-29T11:43:00Z",
   "target_day": "20261228",
   "buoys": {
     "boya2": [
@@ -165,6 +165,13 @@
         "lon": 0.20000000298023224,
         "lat": 39.5099983215332,
         "wspd": 1.1699999570846558
+      },
+      {
+        "time": "2026-12-28T23:00:00Z",
+        "hsobs": 0.4699999988079071,
+        "lon": 0.20000000298023224,
+        "lat": 39.5099983215332,
+        "wspd": 1.8799999952316284
       }
     ]
   }
