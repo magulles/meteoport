@@ -1,6 +1,6 @@
 {
   "summary": {
-    "generated_at_utc": "2026-12-28T12:30:42Z",
+    "generated_at_utc": "2026-12-29T00:21:49Z",
     "past_days": 1,
     "copernicus_forecast_days": 5,
     "copernicus_forecast_hours": 144,
@@ -17,54 +17,6 @@
       "lon": 0.1666666666666572,
       "lat": 38.91666666666666,
       "forecast": [
-        {
-          "time": "2026-12-27T00:00:00Z",
-          "hs_cop": 0.44,
-          "tp_cop": 7.32,
-          "di_cop": 42.94
-        },
-        {
-          "time": "2026-12-27T03:00:00Z",
-          "hs_cop": 0.47,
-          "tp_cop": 6.71,
-          "di_cop": 45.52
-        },
-        {
-          "time": "2026-12-27T06:00:00Z",
-          "hs_cop": 0.47,
-          "tp_cop": 6.21,
-          "di_cop": 46.12
-        },
-        {
-          "time": "2026-12-27T09:00:00Z",
-          "hs_cop": 0.44,
-          "tp_cop": 5.87,
-          "di_cop": 45.23
-        },
-        {
-          "time": "2026-12-27T12:00:00Z",
-          "hs_cop": 0.43,
-          "tp_cop": 5.56,
-          "di_cop": 32.2
-        },
-        {
-          "time": "2026-12-27T15:00:00Z",
-          "hs_cop": 0.38,
-          "tp_cop": 5.24,
-          "di_cop": 34.12
-        },
-        {
-          "time": "2026-12-27T18:00:00Z",
-          "hs_cop": 0.42,
-          "tp_cop": 4.68,
-          "di_cop": 42.84
-        },
-        {
-          "time": "2026-12-27T21:00:00Z",
-          "hs_cop": 0.65,
-          "tp_cop": 4.35,
-          "di_cop": 38.06
-        },
         {
           "time": "2026-12-28T00:00:00Z",
           "hs_cop": 0.99,
@@ -310,6 +262,54 @@
           "hs_cop": 0.96,
           "tp_cop": 4.86,
           "di_cop": 259.51
+        },
+        {
+          "time": "2027-01-02T03:00:00Z",
+          "hs_cop": 0.92,
+          "tp_cop": null,
+          "di_cop": 263.73
+        },
+        {
+          "time": "2027-01-02T06:00:00Z",
+          "hs_cop": 0.89,
+          "tp_cop": null,
+          "di_cop": 269.1
+        },
+        {
+          "time": "2027-01-02T09:00:00Z",
+          "hs_cop": 0.87,
+          "tp_cop": null,
+          "di_cop": 273.84
+        },
+        {
+          "time": "2027-01-02T12:00:00Z",
+          "hs_cop": 0.84,
+          "tp_cop": null,
+          "di_cop": 275.47
+        },
+        {
+          "time": "2027-01-02T15:00:00Z",
+          "hs_cop": 0.75,
+          "tp_cop": null,
+          "di_cop": 276.87
+        },
+        {
+          "time": "2027-01-02T18:00:00Z",
+          "hs_cop": 0.65,
+          "tp_cop": null,
+          "di_cop": 281.17
+        },
+        {
+          "time": "2027-01-02T21:00:00Z",
+          "hs_cop": 0.55,
+          "tp_cop": null,
+          "di_cop": 287.28
+        },
+        {
+          "time": "2027-01-03T00:00:00Z",
+          "hs_cop": 0.44,
+          "tp_cop": null,
+          "di_cop": 292.12
         }
       ],
       "cop_search_info": {
@@ -319,7 +319,7 @@
         "used_request_lat": 38.93151176088488,
         "distance_to_selected_grid_km": 2.826,
         "hs_valid_count": 49,
-        "tp_valid_count": 49,
+        "tp_valid_count": 41,
         "di_valid_count": 49,
         "total_count": 49,
         "hs_valid_ratio": 1.0,
@@ -335,54 +335,6 @@
       "lon": 0.6666666666666572,
       "lat": 38.83333333333333,
       "forecast": [
-        {
-          "time": "2026-12-27T00:00:00Z",
-          "hs_cop": 0.51,
-          "tp_cop": 7.13,
-          "di_cop": 43.29
-        },
-        {
-          "time": "2026-12-27T03:00:00Z",
-          "hs_cop": 0.53,
-          "tp_cop": 6.55,
-          "di_cop": 42.22
-        },
-        {
-          "time": "2026-12-27T06:00:00Z",
-          "hs_cop": 0.5,
-          "tp_cop": 6.17,
-          "di_cop": 41.76
-        },
-        {
-          "time": "2026-12-27T09:00:00Z",
-          "hs_cop": 0.44,
-          "tp_cop": 5.84,
-          "di_cop": 41.84
-        },
-        {
-          "time": "2026-12-27T12:00:00Z",
-          "hs_cop": 0.39,
-          "tp_cop": 5.53,
-          "di_cop": 42.39
-        },
-        {
-          "time": "2026-12-27T15:00:00Z",
-          "hs_cop": 0.5,
-          "tp_cop": 5.2,
-          "di_cop": 26.4
-        },
-        {
-          "time": "2026-12-27T18:00:00Z",
-          "hs_cop": 0.68,
-          "tp_cop": 4.74,
-          "di_cop": 19.91
-        },
-        {
-          "time": "2026-12-27T21:00:00Z",
-          "hs_cop": 0.73,
-          "tp_cop": 3.47,
-          "di_cop": 24.37
-        },
         {
           "time": "2026-12-28T00:00:00Z",
           "hs_cop": 0.85,
@@ -628,6 +580,54 @@
           "hs_cop": 2.6,
           "tp_cop": 5.97,
           "di_cop": 222.55
+        },
+        {
+          "time": "2027-01-02T03:00:00Z",
+          "hs_cop": 2.46,
+          "tp_cop": null,
+          "di_cop": 226.26
+        },
+        {
+          "time": "2027-01-02T06:00:00Z",
+          "hs_cop": 2.27,
+          "tp_cop": null,
+          "di_cop": 230.5
+        },
+        {
+          "time": "2027-01-02T09:00:00Z",
+          "hs_cop": 2.12,
+          "tp_cop": null,
+          "di_cop": 236.4
+        },
+        {
+          "time": "2027-01-02T12:00:00Z",
+          "hs_cop": 1.95,
+          "tp_cop": null,
+          "di_cop": 244.14
+        },
+        {
+          "time": "2027-01-02T15:00:00Z",
+          "hs_cop": 1.78,
+          "tp_cop": null,
+          "di_cop": 248.71
+        },
+        {
+          "time": "2027-01-02T18:00:00Z",
+          "hs_cop": 1.59,
+          "tp_cop": null,
+          "di_cop": 253.0
+        },
+        {
+          "time": "2027-01-02T21:00:00Z",
+          "hs_cop": 1.36,
+          "tp_cop": null,
+          "di_cop": 257.81
+        },
+        {
+          "time": "2027-01-03T00:00:00Z",
+          "hs_cop": 1.13,
+          "tp_cop": null,
+          "di_cop": 260.74
         }
       ],
       "cop_search_info": {
@@ -637,7 +637,7 @@
         "used_request_lat": 38.83472936063023,
         "distance_to_selected_grid_km": 0.588,
         "hs_valid_count": 49,
-        "tp_valid_count": 49,
+        "tp_valid_count": 41,
         "di_valid_count": 49,
         "total_count": 49,
         "hs_valid_ratio": 1.0,
@@ -653,54 +653,6 @@
       "lon": 0.1666666666666572,
       "lat": 39.5,
       "forecast": [
-        {
-          "time": "2026-12-27T00:00:00Z",
-          "hs_cop": 0.47,
-          "tp_cop": 6.72,
-          "di_cop": 55.87
-        },
-        {
-          "time": "2026-12-27T03:00:00Z",
-          "hs_cop": 0.5,
-          "tp_cop": 6.18,
-          "di_cop": 56.31
-        },
-        {
-          "time": "2026-12-27T06:00:00Z",
-          "hs_cop": 0.47,
-          "tp_cop": 5.74,
-          "di_cop": 56.33
-        },
-        {
-          "time": "2026-12-27T09:00:00Z",
-          "hs_cop": 0.4,
-          "tp_cop": 5.47,
-          "di_cop": 56.8
-        },
-        {
-          "time": "2026-12-27T12:00:00Z",
-          "hs_cop": 0.38,
-          "tp_cop": 5.14,
-          "di_cop": 51.69
-        },
-        {
-          "time": "2026-12-27T15:00:00Z",
-          "hs_cop": 0.35,
-          "tp_cop": 4.62,
-          "di_cop": 48.27
-        },
-        {
-          "time": "2026-12-27T18:00:00Z",
-          "hs_cop": 0.33,
-          "tp_cop": 4.52,
-          "di_cop": 39.59
-        },
-        {
-          "time": "2026-12-27T21:00:00Z",
-          "hs_cop": 0.72,
-          "tp_cop": 3.04,
-          "di_cop": 29.86
-        },
         {
           "time": "2026-12-28T00:00:00Z",
           "hs_cop": 1.1,
@@ -946,6 +898,54 @@
           "hs_cop": 1.02,
           "tp_cop": 4.65,
           "di_cop": 237.92
+        },
+        {
+          "time": "2027-01-02T03:00:00Z",
+          "hs_cop": 1.02,
+          "tp_cop": null,
+          "di_cop": 237.47
+        },
+        {
+          "time": "2027-01-02T06:00:00Z",
+          "hs_cop": 1.08,
+          "tp_cop": null,
+          "di_cop": 245.19
+        },
+        {
+          "time": "2027-01-02T09:00:00Z",
+          "hs_cop": 1.11,
+          "tp_cop": null,
+          "di_cop": 248.75
+        },
+        {
+          "time": "2027-01-02T12:00:00Z",
+          "hs_cop": 1.11,
+          "tp_cop": null,
+          "di_cop": 249.8
+        },
+        {
+          "time": "2027-01-02T15:00:00Z",
+          "hs_cop": 1.01,
+          "tp_cop": null,
+          "di_cop": 250.3
+        },
+        {
+          "time": "2027-01-02T18:00:00Z",
+          "hs_cop": 0.86,
+          "tp_cop": null,
+          "di_cop": 249.75
+        },
+        {
+          "time": "2027-01-02T21:00:00Z",
+          "hs_cop": 0.72,
+          "tp_cop": null,
+          "di_cop": 257.67
+        },
+        {
+          "time": "2027-01-03T00:00:00Z",
+          "hs_cop": 0.59,
+          "tp_cop": null,
+          "di_cop": 289.21
         }
       ],
       "cop_search_info": {
@@ -955,7 +955,7 @@
         "used_request_lat": 39.51,
         "distance_to_selected_grid_km": 3.068,
         "hs_valid_count": 49,
-        "tp_valid_count": 49,
+        "tp_valid_count": 41,
         "di_valid_count": 49,
         "total_count": 49,
         "hs_valid_ratio": 1.0,
